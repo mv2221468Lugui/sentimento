@@ -1,0 +1,37 @@
+texto,classe,grupo
+"Fiquei muito satisfeito com a compra, recomendo demais!",positive,direto
+"Que show de apresentação! Cada detalhe estava impecável.",positive,direto
+"O técnico resolveu tudo rapidinho. Valeu demais!",positive,direto
+"Recebi um atendimento cuidadoso e saí feliz.",positive,direto
+"Minha encomenda chegou antes do prazo e em ótimo estado.",positive,direto
+"Adorei voltar lá, o lugar tem uma energia maravilhosa.",positive,direto
+"A nova versão está muito mais fácil de usar.",positive,direto
+"Não esperava gostar tanto, que surpresa boa!",positive,direto
+"Mesmo com o atraso, a comida estava deliciosa e voltaria.",positive,misto
+"O café é caro, mas o atendimento excelente me conquistou.",positive,misto
+"O suporte demorou, mas resolveu tudo e fiquei satisfeito.",positive,misto
+"Pensei que seria uma decepção, mas achei o show incrível.",positive,misto
+"A entrega atrasou três dias e ainda veio faltando um item.",negative,direto
+"Detestei o atendimento por telefone.",negative,direto
+"Esse aplicativo trava sempre que abro. Péssimo.",negative,direto
+"Esperava bem mais pelo preço que paguei.",negative,direto
+"Fui tratado com descaso e pretendo cancelar.",negative,direto
+"O pedido veio frio e com a embalagem rasgada.",negative,direto
+"Já mandei quatro mensagens e ninguém respondeu. Que raiva.",negative,direto
+"A instalação foi uma dor de cabeça do início ao fim.",negative,direto
+"Ótimo serviço: cobraram duas vezes e nem responderam.",negative,ironia
+"Parabéns, o sistema conseguiu apagar meu trabalho de novo.",negative,ironia
+"A interface é bonita, mas o aplicativo é tão lento que desisti.",negative,misto
+"Maravilha, perdi a manhã inteira esperando um técnico que nem veio.",negative,ironia
+"A unidade da avenida abre às nove horas.",neutral,direto
+"O produto está disponível nas cores azul e verde.",neutral,direto
+"O ônibus sai do terminal na plataforma quatro.",neutral,direto
+"Enviei os documentos solicitados por e-mail.",neutral,direto
+"A atualização altera o nome de dois menus.",neutral,direto
+"A previsão indica chuva para o fim do dia.",neutral,direto
+"A sala de aula fica no segundo andar.",neutral,direto
+"O relatório inclui os dados coletados em outubro.",neutral,direto
+"A assinatura mensal custa vinte e nove reais.",neutral,direto
+"A próxima etapa é confirmar o horário no aplicativo.",neutral,direto
+"O evento terá duração de duas horas.",neutral,direto
+"A embalagem contém cinquenta unidades.",neutral,direto
